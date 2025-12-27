@@ -1,0 +1,20 @@
+
+---
+
+## ✅ 3. **`requirements.txt`**
+
+```txt
+numpy
+pandas
+ccxt
+requests
+textblob
+scikit-learn
+statsmodels
+prophet
+xgboost
+lightgbm
+catboost
+tensorflow
+keras
+matplotlib  # (optional, but useful if you add plotting later)
